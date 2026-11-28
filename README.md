@@ -9,6 +9,12 @@
 ### Shopping Cart
 ![Shopping Cart](screenshot/cart.png)
 
+### System Architecture Diagram
+![Shopping Cart](screenshot/System-Architecture-diagram.png)
+
+### Database Diagram
+![Shopping Cart](screenshot/Database-diagram.png)
+
 
 Full-stack e-commerce web application developed to provide users with a modern online shopping experience. The application allows users to browse products, explore categories, view product details, manage their shopping carts, create accounts, and complete purchases through an integrated payment system.
 
