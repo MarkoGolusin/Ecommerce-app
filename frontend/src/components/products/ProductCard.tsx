@@ -1,9 +1,12 @@
-import { Heart, ShoppingBag, Star } from 'lucide-react';
+
+import { ShoppingBag, Star } from 'lucide-react';
+import { Link } from 'react-router-dom';
+
 import type { Product } from '../../types/product';
 
 interface ProductCardProps {
   product: Product;
-  onAddToCart: (product: Product) => void;
+  onAddToCart: (productId: number) => void;
 }
 
 export default function ProductCard({
@@ -12,8 +15,10 @@ export default function ProductCard({
 }: ProductCardProps) {
   return (
     <article className="group overflow-hidden rounded-2xl border border-gray-100 bg-white transition hover:-translate-y-1 hover:shadow-lg">
-      {/* Product image */}
-      <div className="relative aspect-square overflow-hidden bg-gray-100">
+      <Link
+        to={`/products/${product.id}`}
+        className="relative block aspect-square overflow-hidden bg-gray-100"
+      >
         <img
           src={product.image}
           alt={product.name}
@@ -26,29 +31,26 @@ export default function ProductCard({
             {product.badge}
           </span>
         )}
+      </Link>
 
-        <button
-          aria-label={`Add ${product.name} to wishlist`}
-          className="absolute right-4 top-4 rounded-full bg-white p-2 text-gray-700 shadow-sm transition hover:text-red-500"
-        >
-          <Heart size={18} />
-        </button>
-      </div>
-
-      {/* Product information */}
       <div className="p-5">
         <p className="mb-2 text-xs font-medium uppercase tracking-wider text-gray-400">
           {product.category}
         </p>
 
-        <h3 className="mb-3 font-semibold text-gray-900">
+        <Link
+          to={`/products/${product.id}`}
+          className="mb-3 block font-semibold text-gray-900 hover:text-indigo-600"
+        >
           {product.name}
-        </h3>
+        </Link>
 
         <div className="mb-4 flex items-center gap-1 text-sm">
           <Star size={15} className="fill-yellow-400 text-yellow-400" />
           <span className="font-medium text-gray-700">{product.rating}</span>
-          <span className="text-gray-400">({product.reviews} reviews)</span>
+          <span className="text-gray-400">
+            ({product.reviews} reviews)
+          </span>
         </div>
 
         <div className="flex items-center justify-between gap-3">
@@ -65,7 +67,7 @@ export default function ProductCard({
           </div>
 
           <button
-            onClick={() => onAddToCart(product)}
+            onClick={() => onAddToCart(product.id)}
             aria-label={`Add ${product.name} to cart`}
             className="rounded-lg bg-indigo-600 p-3 text-white transition hover:bg-indigo-700"
           >

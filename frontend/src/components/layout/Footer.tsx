@@ -17,7 +17,7 @@ export default function Footer() {
           <div>
             <a href="/" className="mb-5 flex items-center gap-2 text-2xl font-bold text-white">
               <ShoppingBag size={25} />
-              Shop<span className="text-indigo-400">Sphere</span>
+              Shop<span className="text-indigo-400">Test</span>
             </a>
 
             <p className="max-w-xs text-sm leading-6 text-gray-400">
@@ -26,17 +26,15 @@ export default function Footer() {
             </p>
 
             <div className="mt-6 flex gap-4">
-  <a href="#" aria-label="Facebook" className="hover:text-indigo-400">
+  <a href="https://facebook.com/" aria-label="Facebook" className="hover:text-indigo-400">
     <FaFacebook size={20} />
   </a>
 
-  <a href="#" aria-label="Instagram" className="hover:text-indigo-400">
+  <a href="https://www.instagram.com/" aria-label="Instagram" className="hover:text-indigo-400">
     <FaInstagram size={20} />
   </a>
 
-  <a href="#" aria-label="Twitter" className="hover:text-indigo-400">
-    <FaTwitter size={20} />
-  </a>
+  
 </div>
           </div>
 
@@ -44,10 +42,8 @@ export default function Footer() {
           <div>
             <h3 className="mb-5 font-semibold text-white">Shopping</h3>
             <ul className="space-y-3 text-sm text-gray-400">
-              <li><a href="#products" className="hover:text-white">All Products</a></li>
-              <li><a href="#categories" className="hover:text-white">Categories</a></li>
-              <li><a href="#products" className="hover:text-white">Featured Products</a></li>
-              <li><a href="#products" className="hover:text-white">Special Offers</a></li>
+              <li><a href="products" className="hover:text-white">All Products</a></li>
+              <li><a href="categories" className="hover:text-white">Categories</a></li>
             </ul>
           </div>
 
@@ -90,7 +86,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-14 border-t border-gray-800 pt-6 text-center text-sm text-gray-500">
-          © {new Date().getFullYear()} ShopSphere. All rights reserved.
+          © {new Date().getFullYear()} Marko Golusin. All rights reserved.
         </div>
       </div>
     </footer>

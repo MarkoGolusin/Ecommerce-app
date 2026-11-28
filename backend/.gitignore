@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+*.log
+/generated/prisma
+
+# Environment variables
+.env
+.env.*
+!.env.example
