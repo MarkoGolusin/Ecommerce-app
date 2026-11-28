@@ -1,5 +1,15 @@
 # Full-Stack E-Commerce Application
 
+### Homepage
+![Homepage](screenshot/homepage.png)
+
+### Categories
+![Products](screenshot/categories.png)
+
+### Shopping Cart
+![Shopping Cart](screenshot/cart.png)
+
+
 Full-stack e-commerce web application developed to provide users with a modern online shopping experience. The application allows users to browse products, explore categories, view product details, manage their shopping carts, create accounts, and complete purchases through an integrated payment system.
 
 The project was developed using React, TypeScript, Tailwind CSS, Vite, and React Router for the frontend, while the backend was built with Node.js, Express, and TypeScript. PostgreSQL is used as the relational database, with Prisma ORM handling database operations and migrations. Additional technologies include JWT and bcrypt for authentication, Zod for data validation, Stripe for payment processing, and Swagger/OpenAPI for API documentation. Automated testing is implemented using Vitest, Supertest, React Testing Library, and Playwright.
@@ -44,3 +54,4 @@ Possible future improvements include developing an administrative dashboard for 
 Marko Golusin
 GitHub: https://github.com/MarkoGolusin
 Project Repository: https://github.com/MarkoGolusin/Ecommerce-app
+
